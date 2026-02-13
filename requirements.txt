@@ -1,0 +1,29 @@
+# Core LLM
+ollama
+
+# Computer Control
+pyautogui
+keyboard
+mouse
+
+# Vision & Screenshots
+opencv-python
+pillow
+mss
+
+# Voice (Offline)
+pyttsx3
+SpeechRecognition
+pyaudio
+
+# System Management
+psutil
+
+# Utilities
+python-dotenv
+colorama
+
+# Web Browsing
+requests
+beautifulsoup4
+googlesearch-python

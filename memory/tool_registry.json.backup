@@ -1,0 +1,38 @@
+{
+  "tools": {
+    "Command Prompt Opener": {
+      "description": "Opens the Windows Command Prompt (cmd.exe)",
+      "file_path": "tools\\CommandPromptOpener.py",
+      "created_at": "2026-02-13T01:19:39.308803",
+      "success_rate": 0.6400000000000001,
+      "usage_count": 2,
+      "last_used": "2026-02-13T15:49:57.783968"
+    },
+    "Calculator Opener": {
+      "description": "A tool that opens the Calculator application.",
+      "file_path": "tools\\CalculatorOpener.py",
+      "created_at": "2026-02-13T01:39:17.069167",
+      "success_rate": 1.0,
+      "usage_count": 0,
+      "last_used": null
+    },
+    "Command Prompt Opener (Recreated)": {
+      "description": "A recreated version of the Command Prompt opener using existing tools and capabilities.",
+      "file_path": "tools\\CommandPromptOpenerRecreated.py",
+      "created_at": "2026-02-13T01:40:49.134884",
+      "success_rate": 0.0,
+      "usage_count": 1,
+      "last_used": "2026-02-13T15:50:40.399443"
+    },
+    "Tic Tac Toe Game": {
+      "description": "A game of Tic Tac Toe where you are X and I am O.",
+      "file_path": "tools\\TicTacToeGame.py",
+      "created_at": "2026-02-13T15:41:28.462524",
+      "success_rate": 1.0,
+      "usage_count": 0,
+      "last_used": null
+    }
+  },
+  "total_created": 4,
+  "last_created": "2026-02-13T15:41:28.462534"
+}

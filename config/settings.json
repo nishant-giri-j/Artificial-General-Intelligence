@@ -1,0 +1,34 @@
+{
+  "llm": {
+    "model": "llama3",
+    "temperature": 0.7,
+    "context_window": 4096,
+    "offline_only": true
+  },
+  "agent": {
+    "name": "Friday",
+    "enable_self_modification": true,
+    "enable_tool_creation": true,
+    "enable_recommendations": true,
+    "recommendation_idle_seconds": 120,
+    "enable_background_learning": true
+  },
+  "safety": {
+    "require_approval_for_modifications": false,
+    "backup_before_modification": true,
+    "test_before_deploy": true,
+    "restricted_paths": [],
+    "max_tool_execution_time": 30
+  },
+  "voice": {
+    "enabled": false,
+    "wake_word": "hey friday",
+    "voice_rate": 150,
+    "voice_volume": 0.9
+  },
+  "development": {
+    "enable_growth_stages": true,
+    "track_milestones": true,
+    "sandbox_experiments": true
+  }
+}

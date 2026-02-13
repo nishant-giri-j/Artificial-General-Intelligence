@@ -1,0 +1,57 @@
+{
+  "birth_date": "2026-02-12T19:46:29.437645",
+  "current_stage": "toddler",
+  "interaction_count": 77,
+  "milestones": [
+    {
+      "stage": "infant",
+      "interaction_count": 10,
+      "timestamp": "2026-02-12T20:10:39.028424",
+      "description": "Progressed to infant stage"
+    },
+    {
+      "stage": "newborn",
+      "interaction_count": 11,
+      "timestamp": "2026-02-12T20:12:13.332415",
+      "description": "Progressed to newborn stage"
+    },
+    {
+      "stage": "toddler",
+      "interaction_count": 50,
+      "timestamp": "2026-02-13T00:54:09.280845",
+      "description": "Progressed to toddler stage"
+    }
+  ],
+  "stages": {
+    "newborn": {
+      "threshold": 0,
+      "description": "Just born, learning to perceive and respond",
+      "achieved": true,
+      "achieved_at": "2026-02-12T20:12:13.332408"
+    },
+    "infant": {
+      "threshold": 10,
+      "description": "Creating first tools, handling simple tasks",
+      "achieved": true,
+      "achieved_at": "2026-02-12T20:10:39.028413"
+    },
+    "toddler": {
+      "threshold": 50,
+      "description": "Complex workflows, pattern recognition",
+      "achieved": true,
+      "achieved_at": "2026-02-13T00:54:09.280835"
+    },
+    "child": {
+      "threshold": 200,
+      "description": "Self-modification, proactive assistance",
+      "achieved": false
+    },
+    "mature": {
+      "threshold": 1000,
+      "description": "Full autonomy, deep understanding",
+      "achieved": false
+    }
+  },
+  "personality_traits": [],
+  "learned_skills": []
+}
